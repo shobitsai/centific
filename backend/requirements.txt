@@ -1,0 +1,2 @@
+Flask==3.0.3
+azure-storage-blob>=12.20.0,<13
